@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+}
+
+/* HEADER SOMBRE */
+.top-header {
+    background: linear-gradient(to right, #1e1e1e, #2c2c2c);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.menu {
+    position: absolute;
+    left: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+.wrapper {
+    width: 900px;
+    margin: 40px auto;
+}
+
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.progress-container {
+    width: 300px;
+    height: 6px;
+    background: #ddd;
+    border-radius: 5px;
+}
+
+.progress {
+    width: 93%;
+    height: 100%;
+    background: #2d6cdf;
+    border-radius: 5px;
+}
+
+.user {
+    text-align: right;
+    font-size: 12px;
+}
+
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.full {
+    grid-column: span 2;
+}
+
+.form-group label {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #2d6cdf;
+}
+
+
+.info-box {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 12px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+.btn-container {
+    text-align: right;
+    margin-top: 20px;
+}
+
+button {
+    background: #2d6cdf;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1f4fb5;
+}
+
+
+.step {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #666;
+}
